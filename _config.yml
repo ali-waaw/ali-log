@@ -1,0 +1,35 @@
+title: "سجلّ علي"
+description: "سجلّ قراءة وتعلّم في التقنية والذكاء الاصطناعي والبرمجيات واللغات"
+lang: ar
+timezone: Asia/Baghdad
+
+# مهم: بدّل هذا لرابط موقعك الفعلي بعد النشر (يُستخدم في RSS وميتاداتا المشاركة)
+url: "https://example.netlify.app"
+
+markdown: kramdown
+permalink: /:year/:month/:day/:title/
+
+plugins:
+  - jekyll-feed
+
+collections:
+  students:
+    output: true
+    permalink: /students/:path/
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+  - scope:
+      path: ""
+      type: "students"
+    values:
+      layout: "student"
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
